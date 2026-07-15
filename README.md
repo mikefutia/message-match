@@ -80,3 +80,7 @@ is already connected, it can pull a live running ad for you — but it's never r
 Built by [Mike Futia](https://x.com/mikefutia) for **[SCALE AI](https://www.skool.com/scale-ai/about)** — the community where I drop a system like this most weeks: a real tool for DTC brands and creative agencies, how it works, and how to build it yourself. Members also get **CreativeOS**, where tools like this are wired into a full brand brain your whole team shares.
 
 → [skool.com/scale-ai/about](https://www.skool.com/scale-ai/about)
+
+## License
+
+[MIT](LICENSE) © 2026 SCALE AI / Mike Futia
