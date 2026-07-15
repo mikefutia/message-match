@@ -1,0 +1,25 @@
+{
+  "_comment": "Bootstrap reference for the message-match / ad-scent model. This is a scoring RUBRIC, not the scorer — the actual grading is model judgment against the ad and page copy (see SKILL.md step 2). Weights sum to 100.",
+  "concept": "Message match (Unbounce/Oli Gardner) / ad scent: a visitor follows a continuous trail of promise, wording, offer and visuals from ad to landing page, and abandons the moment the trail goes cold. The seam between ad and page is one of the cheapest conversion leaks to fix because closing it is a copy change, not more ad spend.",
+  "verdict_bands": {
+    "tight": [85, 100],
+    "leaky": [60, 84],
+    "broken": [0, 59]
+  },
+  "load_bearing_cap": "A break on 'promise' or 'offer' caps the verdict at LEAKY even if the weighted total lands in the tight band. These two dimensions are what the visitor is actively chasing.",
+  "status_scoring": {
+    "match": "full weight",
+    "drift": "~half weight — recognizable but weakened, buried, or reworded enough to cause hesitation",
+    "break": "~0 — page contradicts, drops, or ignores what the ad set up",
+    "n/a": "dimension does not apply; redistribute its weight proportionally across applicable dimensions"
+  },
+  "dimensions": [
+    {"name": "Promise / headline", "weight": 25, "match": "page hero restates the ad's core promise in the first 3 seconds", "break": "ad promise nowhere above the fold; page opens on brand story or a different benefit"},
+    {"name": "Offer", "weight": 20, "match": "the exact offer in the ad (discount, trial, price, bundle) is visible and identical on the page", "break": "ad says 50% off; page shows full price or a different / re-gated code"},
+    {"name": "Angle / hook", "weight": 20, "match": "page continues the same story and mechanism the ad led with", "break": "ad leads 'sleep', page leads 'energy'; ad leads problem, page leads features"},
+    {"name": "CTA continuity", "weight": 10, "match": "page's primary action matches the ad's CTA verb and expectation", "break": "ad 'Shop the sale' vs page main button 'Learn more' / email signup"},
+    {"name": "Audience specificity", "weight": 10, "match": "if the ad names a segment, the page speaks to that segment", "break": "ad 'for oily skin'; page is a generic all-skin-types homepage"},
+    {"name": "Proof continuity", "weight": 10, "match": "claims the ad makes (#1 rated, clinically proven, 50k sold) are substantiated on the page", "break": "ad makes a strong claim; page shows no rating, no proof, no receipts"},
+    {"name": "Visual continuity", "weight": 5, "match": "page look (hero image, product, colors, packaging) matches the creative just seen", "break": "ad is bright UGC of the product; page hero is unrelated lifestyle stock"}
+  ]
+}
